@@ -10,7 +10,7 @@ body {
 
 
 header {
-  background-color: #4a90e2;
+  background-color: #2a5d9f;
   color: white;
   text-align: center;
   padding: 20px 0;
@@ -79,3 +79,4 @@ footer a {
 footer a:hover {
   color: #fff;
 }
+
